@@ -1,1 +1,1 @@
-Welcome to the Freesona wiki!
+The Wiki has been moved [here.](https://docs.fs.soquincy.qzz.io/)
