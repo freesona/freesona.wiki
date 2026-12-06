@@ -1,1 +1,1 @@
-The Wiki has been moved [here.](https://docs.fs.soquincy.qzz.io/)
+The wiki has been moved [here.](https://docs.fs.soquincy.qzz.io/)
